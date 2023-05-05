@@ -10,8 +10,8 @@
 
 
 ## Setup:
-* Follow all the instructions outline in the chapter 5 of the OpenHaptics documentation entitled '5. SETTING UP MICROSOFT VISUAL STUDIO DEVELOPER ENVIRONMENT'. This can be found at "C:\OpenHaptics\Developer\3.5.0\docs\OpenHaptics_Toolkit_ProgrammersGuide.pdf".
-* Run 'Touch Smart Setup', and make sure there are no errors in calibrating the pen. See 'Common Issues' for a guide to fix any errors that may occur.
+* Clone the 'LabVIEW-VIs', 'Haptic-Programming-Interface',  repositories using GitHub desktop.
 * Copy the Haptic Prog Interface library from the Haptic Programming interface repository to the user.lib folder of the LabVIEW version of your choice.
+* Run 'Touch Smart Setup', and make sure there are no errors in calibrating the pen. See 'Common Issues' for a guide to fix any errors that may occur.
 
 
