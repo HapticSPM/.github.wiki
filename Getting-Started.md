@@ -6,7 +6,7 @@
 * Download the Touch X device driver (https://s3.amazonaws.com/dl.3dsystems.com/binaries/Sensable/driver/Touch_Device_Driver_2023.1.4.exe) to calibrate and connect the device.
 * Download the OpenHaptics toolkit, which provides a library of convenient functions for the haptic pen (https://support.3dsystems.com/s/article/OpenHaptics-for-Windows-Developer-Edition-v35?language=en_US).
 * Download GitHub Desktop to easily manage changes you make to the code https://desktop.github.com/.
-* The Nanonis programming interface LabVIEW library (can be copied from C:\Program Files\National Instruments\LabVIEW 2017\user.lib\ folder of the STM computer).
+* Download the Nanonis programming interface LabVIEW library (can be copied from C:\Program Files\National Instruments\LabVIEW 2017\user.lib\ folder of the STM computer).
 
 
 ## Setup:
