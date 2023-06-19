@@ -14,4 +14,6 @@
 * Copy the Haptic Prog Interface library from the Haptic Programming interface repository to the user.lib folder of the LabVIEW version of your choice.
 * Run 'Touch Smart Setup', and make sure there are no errors in calibrating the pen. See 'Common Issues' for a guide to fix any errors that may occur.
 
+## Quick Start Guide
+The following guide provides a brief overview in using the API in LabVIEW. Note that pressing `Ctrl+H` in the LabVIEW block diagram and hovering over a VI of interest will show the documentation for each VI included in the library. As such, this guide will only provide a brief introduction on how to get started.
 
