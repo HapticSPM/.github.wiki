@@ -17,5 +17,7 @@
 ## Quick Start Guide
 The following guide provides a brief overview in using the API in LabVIEW. Note that pressing `Ctrl+H` in the LabVIEW block diagram and hovering over a VI of interest will show the documentation for each VI included in the library. As such, this guide will only provide a brief introduction on how to get started.
 
+### Initialization
+
 ![image](https://github.com/HapticSPM/.github/assets/86249555/2182c59f-f7f1-4355-ac48-c0a2fa9153bf)
 
