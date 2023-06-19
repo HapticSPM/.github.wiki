@@ -15,9 +15,12 @@
 * Run 'Touch Smart Setup', and make sure there are no errors in calibrating the pen. See 'Common Issues' for a guide to fix any errors that may occur.
 
 ## Quick Start Guide
-The following guide provides a brief overview in using the API in LabVIEW. Note that pressing `Ctrl+H` in the LabVIEW block diagram and hovering over a VI of interest will show the documentation for each VI included in the library. As such, this guide will only provide a brief introduction on how to get started.
+The following guide provides a brief overview in using the API in LabVIEW. Note that pressing `Ctrl+H` in the LabVIEW block diagram and hovering over a VI of interest will show the documentation for each VI included in the library. As such, this guide will only provide a brief introduction on how to get started, and will not explain every single VI's function in detail.
 
 ### Initialization
 
-![image](https://github.com/HapticSPM/.github/assets/86249555/2182c59f-f7f1-4355-ac48-c0a2fa9153bf)
+First, we initialize the haptic workspace, as shown in the image below. First, the *Start.vi VI** starts the main haptic loop, initializing the haptic pen from the C++ back end. This VI must be run before any other. It takes 'write mode', 'read mode', and 'custom mode' as inputs, depending on how the user wants to run the haptic pen. This VI must be run only once, and placed outside of any while loops.
+
+![image](https://github.com/HapticSPM/.github/assets/86249555/dd0f36cc-234c-4104-b885-15c29657c9bb)
+
 
