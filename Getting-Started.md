@@ -1,6 +1,6 @@
 # Getting Started
 
-## Downloads:
+## Downloads
 * Download Visual Studio Community 2022 (https://visualstudio.microsoft.com/vs/) to view and edit C/C++ code.
 * Download LabVIEW from the UW software library (https://it.wisc.edu/services/software/).
 * Download the Touch X device driver (https://s3.amazonaws.com/dl.3dsystems.com/binaries/Sensable/driver/Touch_Device_Driver_2023.1.4.exe) to calibrate and connect the device.
@@ -9,7 +9,7 @@
 * Download the Nanonis programming interface LabVIEW library (can be copied from C:\Program Files\National Instruments\LabVIEW 2017\user.lib\ folder of the STM computer).
 
 
-## Setup:
+## Setup
 * Clone the 'LabVIEW-VIs', 'Haptic-Programming-Interface',  repositories using GitHub desktop.
 * Copy the Haptic Prog Interface library from the Haptic Programming interface repository to the user.lib folder of the LabVIEW version of your choice.
 * Run 'Touch Smart Setup', and make sure there are no errors in calibrating the pen. See 'Common Issues' for a guide to fix any errors that may occur.
