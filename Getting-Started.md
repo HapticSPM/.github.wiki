@@ -23,7 +23,10 @@ First, we initialize the haptic workspace, as shown in the image below. First, t
 
 ![image](https://github.com/HapticSPM/.github/assets/86249555/dd0f36cc-234c-4104-b885-15c29657c9bb)
 
-![image](https://github.com/HapticSPM/.github/assets/86249555/dc6f72fd-eba4-4d52-b89b-6a609bb79a00)
+Next, we run the **Surface Force Set.vi**, which is used to select what type of force will be experienced by the haptic pen from the surface. This vi can be placed inside or outside the while loop, depending on if the user desires to dynamically or statically change the type of force.
+
+![image](https://github.com/HapticSPM/.github/assets/86249555/ac825eb2-e5e3-4f2a-9b87-487a0fc4a78a)
+
 
 
 
