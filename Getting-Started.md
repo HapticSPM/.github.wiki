@@ -23,4 +23,7 @@ First, we initialize the haptic workspace, as shown in the image below. First, t
 
 ![image](https://github.com/HapticSPM/.github/assets/86249555/dd0f36cc-234c-4104-b885-15c29657c9bb)
 
+![image](https://github.com/HapticSPM/.github/assets/86249555/dc6f72fd-eba4-4d52-b89b-6a609bb79a00)
+
+
 
