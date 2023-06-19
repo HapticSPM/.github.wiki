@@ -31,6 +31,12 @@ Next, we run **Position (Reframed) Get.vi**, which should be placed within the w
 
 ![image](https://github.com/HapticSPM/.github/assets/86249555/840fbec0-da67-4103-873d-e0276fbc2cb8)
 
+Lastly, we run **Signal Input.vi**, which passes the signal to be converted to a force from the SPM software to the haptic pen, which is then converted to the force using the parameters from the **Surface Force Set.vi**. This VI also has a gain for further scaling.
 
+![image](https://github.com/HapticSPM/.github/assets/86249555/97a90b41-2c5b-4a99-88ca-a99ace3a36db)
+
+There are many more VIs that allow for configuration, but this is the simplest program to run an SPM using a haptic pen:
+
+![image](https://github.com/HapticSPM/.github/assets/86249555/40f62fec-a839-4485-be26-aa8d832c85cc)
 
 
