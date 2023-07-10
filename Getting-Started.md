@@ -17,6 +17,8 @@
 ## Quick Start Guide
 The following guide provides a brief overview in using the API in LabVIEW. Note that pressing `Ctrl+H` in the LabVIEW block diagram and hovering over a VI of interest will show the documentation for each VI included in the library. As such, this guide will only provide a brief introduction on how to get started, and will not explain every single VI's function in detail.
 
+Note that, while this library was made with Nanonis's LabVIEW API in mind, it is compatible with any signal that can be called by LabVIEW. In order to optimize for speed, the SPM control software should be contained within its own while loop, and be run concurrently to the loop described below. Data between the two should be exchanged using local variables, outlined below.
+
 ### Initialization
 
 First, we initialize the haptic workspace, as shown in the image below. First, the *Start.vi VI** starts the main haptic loop, initializing the haptic pen from the C++ back end. This VI must be run before any other. It takes 'write mode', 'read mode', and 'custom mode' as inputs, depending on how the user wants to run the haptic pen. This VI must be run only once, and placed outside of any while loops.
